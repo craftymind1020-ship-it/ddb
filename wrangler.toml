@@ -6,4 +6,4 @@ directory = "public"
 [[d1_databases]]
 binding = "DB"
 database_name = "shop"
-database_id = "PASTE_YOUR_D1_ID"
+database_id = "f0e63b61-cd03-4562-9f72-fbd058a9f884"
